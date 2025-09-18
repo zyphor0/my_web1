@@ -17,6 +17,10 @@
         <label>Username</label>
 			<input type="text" name="username"  value="<?php echo $username; ?>">
             </div>
+		 <div class="input">
+        <label>Mohammed</label>
+			<input type="text" name="username"  value="<?php echo $username; ?>">
+            </div>
 		
               <div class="input">
         <label>Password</label>
@@ -32,3 +36,4 @@
 	</form>
 </body>
 </html>
+
