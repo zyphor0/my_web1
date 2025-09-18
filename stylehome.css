@@ -1,0 +1,78 @@
+*{
+    margin: 0px;
+    padding:0px;
+    }
+    body{
+        height: 100vh;
+        font-family: system-ui;
+        background-image: url(img/p3.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+    .header{
+    margin: 30px auto 0px;
+                       width:50%;
+    color: white;
+    background: #200016;
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px 20px 0px 0px;
+    border: 10px solid #200016;
+    }
+    form,
+    .content{
+    width: 50%;
+    text-align: left;
+        margin: 0px auto;
+        padding: 20px;
+        border: 10px solid #200016;
+        background: white;
+        border-radius: 0px 0px 20px 20px;
+    }
+    .input{
+        margin: 10px 0px 10px 0px;
+    }
+    .input label {
+        display: block;
+        text-align: left;
+        margin: 3px;
+    }
+    .input input{
+    border-radius: 5px 5px 5px 5px;
+    height: 20px;
+    width:93%;
+    padding: 5px 10px;
+    font-size: 18px;
+    text-align: left;
+    
+    }
+    .inputs input{
+    border-radius: 5px 5px 5px 5px;
+    height: 100px;
+    width:93%;
+    padding: 5px 10px;
+    font-size: 18px;
+    text-align: left;
+    }
+    
+    .btn{
+        padding:10px;
+        font-size:15px;
+        color: white;
+        background: #200016;
+        border:none;
+        border-radius:5px;
+        }
+        select{
+            padding: 10px;
+        }
+        .error {
+            width: 92%; 
+            margin: 0px auto; 
+            padding: 10px; 
+            border: 1px solid #a94442; 
+            color: #a94442; 
+            background: #f2dede; 
+            border-radius: 5px; 
+            text-align: right;
+        }
